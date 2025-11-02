@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Mini-Storefront — Korean BBQ Edition
 
-## Getting Started
+A small React and Next.js storefront built with the App Router and Tailwind CSS.  
+Shoppers can browse menu items, filter by category or price, add items to a cart, and view live stock updates.
 
-First, run the development server:
+---
 
-```bash
+## Setup Instructions
+
+1. Clone or download this repository:
+   git clone <your-repo-url>
+   cd mini-storefront
+Install dependencies:
+npm install
+
+Run the app:
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Project Structure
+src/
+ ├── app/
+ │   ├── api/
+ │   │   └── products/route.js
+ │   ├── components/
+ │   │   ├── Catalog.jsx
+ │   │   ├── ProductList.jsx
+ │   │   ├── ProductCard.jsx
+ │   │   ├── CategoryFilter.jsx
+ │   │   ├── PriceFilter.jsx
+ │   │   ├── CartSummary.jsx
+ │   │   └── StatusMessage.jsx
+ │   └── page.jsx
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Features Checklist
+Setup and Structure	App Router, Tailwind CSS, ESLint enabled	Yes
+Components and JSX	Reusable functional components	Yes
+Lists and Keys	Product list uses .map() and key={id}	Yes
+Props and Callbacks	Parent and child data flow	Yes
+State Management	useState with immutable updates	Yes
+Controlled Inputs	Category and Price filters	Yes
+Conditional Rendering	Loading, Error, and Empty states	Yes
+Effects and Cleanup	Fetch API and stock interval cleanup	Yes
+Lifting State	Shared cart and filter state in Catalog.jsx	Yes
+Styling	Tailwind UI with sand and dark brown theme	Yes
+API Route	/api/products returns JSON data	Yes
 
-## Learn More
+Theme Colors
+Sand Brown: #d8bfa3
+Dark Brown: #3e2f23
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Technologies
+Next.js (App Router)
+React (JSX only, no TypeScript)
+Tailwind CSS (v4)
+Node and npm
