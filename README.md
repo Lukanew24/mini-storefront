@@ -8,7 +8,7 @@ Shoppers can browse menu items, filter by category or price, add items to a cart
 ## Setup Instructions
 
 1. Clone or download this repository:
-   git clone <your-repo-url>
+   git clone <https://github.com/Lukanew24/mini-storefront>
    cd mini-storefront
 Install dependencies:
 npm install
