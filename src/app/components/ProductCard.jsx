@@ -9,8 +9,8 @@ export default function ProductCard({ product, onAdd }) {
   }
 
   return (
-    <div className="rounded-2xl border bg-white p-5 shadow-sm flex flex-col">
-      <div className="text-xs text-neutral-500 mb-2">
+    <div className="rounded-2xl border border-darkbrown bg-white p-5 shadow-sm flex flex-col text-darkbrown">
+      <div className="text-xs text-darkbrown/70 mb-2">
         {product.category}
       </div>
 
@@ -18,19 +18,19 @@ export default function ProductCard({ product, onAdd }) {
         {product.name}
       </h3>
 
-      <div className="text-neutral-700 mb-4">
+      <div className="text-darkbrown/90 mb-4">
         ${product.price.toFixed(2)}
       </div>
 
       <div className="mt-auto flex items-center justify-between">
-        <span className={`text-sm ${outOfStock ? 'text-red-600' : 'text-emerald-600'}`}>
+        <span className={`text-sm ${outOfStock ? 'text-red-700' : 'text-darkbrown'}`}>
           {outOfStock ? 'Out of stock' : product.stock + ' in stock'}
         </span>
 
         <button
           onClick={handleClick}
           disabled={outOfStock}
-          className="inline-flex items-center rounded-xl border px-3 py-2 text-sm font-medium disabled:opacity-40 disabled:cursor-not-allowed hover:shadow"
+          className="inline-flex items-center rounded-xl bg-darkbrown text-sand px-3 py-2 text-sm font-medium hover:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed"
         >
           Add to Cart
         </button>
